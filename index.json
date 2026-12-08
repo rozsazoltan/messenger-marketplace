@@ -92,6 +92,46 @@
       "style": "themes/slate/style.css"
     },
     {
+      "id": "discord",
+      "name": "Discord",
+      "description": "A Discord-inspired palette with vivid periwinkle accents.",
+      "author": "fMess contributors",
+      "official": true,
+      "version": "1.0.0",
+      "modes": ["light", "dark"],
+      "style": "themes/discord/style.css"
+    },
+    {
+      "id": "imessage",
+      "name": "iMessage",
+      "description": "A clean blue palette inspired by Apple Messages.",
+      "author": "fMess contributors",
+      "official": true,
+      "version": "1.0.0",
+      "modes": ["light", "dark"],
+      "style": "themes/imessage/style.css"
+    },
+    {
+      "id": "teams",
+      "name": "Teams",
+      "description": "A calm neutral palette with Teams-inspired violet accents.",
+      "author": "fMess contributors",
+      "official": true,
+      "version": "1.0.0",
+      "modes": ["light", "dark"],
+      "style": "themes/teams/style.css"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "A bright blue palette with Telegram-inspired chat surfaces.",
+      "author": "fMess contributors",
+      "official": true,
+      "version": "1.0.0",
+      "modes": ["light", "dark"],
+      "style": "themes/telegram/style.css"
+    },
+    {
       "id": "message-tools",
       "name": "Char Counter",
       "description": "Adds a live character counter in the message composer.",

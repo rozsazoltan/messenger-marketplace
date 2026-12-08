@@ -1,0 +1,50 @@
+/* Adapted from fMess Telegram palette; see ../LICENSE.fmess. */
+.viewdock-theme {
+  --theme-color-scheme: light;
+  --theme-bg: #eaf3fa;
+  --theme-shell: #d2e0eb;
+  --theme-surface: #ffffff;
+  --theme-wallpaper-fade: #eaf3fa;
+  --theme-button-background: #e2edf5;
+  --theme-text: #17212b;
+  --theme-muted: #526777;
+  --theme-line: #cbd9e4;
+  --theme-accent: #168ac4;
+  --theme-outgoing-background: #bfe9d0;
+  --theme-hover-background: #deebf4;
+  --theme-hover-text: #17212b;
+  --theme-active-background: #d4eafa;
+  --theme-active-text: #17212b;
+  --theme-selection-background: #dcecf7;
+  --theme-selection-text: #17212b;
+  --theme-input-background: #ffffff;
+  --theme-input-text: #17212b;
+  --theme-input-placeholder: #526777;
+  --theme-input-border: #cbd9e4;
+  --theme-input-focus: #168ac4;
+}
+
+.viewdock-theme.__fb-dark-mode {
+  --theme-color-scheme: dark;
+  --theme-bg: #17212b;
+  --theme-shell: #101820;
+  --theme-surface: #1f2c38;
+  --theme-wallpaper-fade: #17212b;
+  --theme-button-background: #22313f;
+  --theme-text: #e6edf3;
+  --theme-muted: #a0afbb;
+  --theme-line: #30404e;
+  --theme-accent: #54b4e8;
+  --theme-outgoing-background: #285d48;
+  --theme-hover-background: #273746;
+  --theme-hover-text: #e6edf3;
+  --theme-active-background: #263f51;
+  --theme-active-text: #e6edf3;
+  --theme-selection-background: #233a4b;
+  --theme-selection-text: #e6edf3;
+  --theme-input-background: #1f2c38;
+  --theme-input-text: #e6edf3;
+  --theme-input-placeholder: #a0afbb;
+  --theme-input-border: #30404e;
+  --theme-input-focus: #54b4e8;
+}

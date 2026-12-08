@@ -1,0 +1,50 @@
+/* Adapted from fMess iMessage palette; see ../LICENSE.fmess. */
+.viewdock-theme {
+  --theme-color-scheme: light;
+  --theme-bg: #f2f2f7;
+  --theme-shell: #d1d1d6;
+  --theme-surface: #ffffff;
+  --theme-wallpaper-fade: #f2f2f7;
+  --theme-button-background: #e5e5ea;
+  --theme-text: #1c1c1e;
+  --theme-muted: #636366;
+  --theme-line: #d1d1d6;
+  --theme-accent: #007aff;
+  --theme-outgoing-background: #a9d2ff;
+  --theme-hover-background: #e9e9ee;
+  --theme-hover-text: #1c1c1e;
+  --theme-active-background: #dcecff;
+  --theme-active-text: #1c1c1e;
+  --theme-selection-background: #e2efff;
+  --theme-selection-text: #1c1c1e;
+  --theme-input-background: #ffffff;
+  --theme-input-text: #1c1c1e;
+  --theme-input-placeholder: #636366;
+  --theme-input-border: #d1d1d6;
+  --theme-input-focus: #007aff;
+}
+
+.viewdock-theme.__fb-dark-mode {
+  --theme-color-scheme: dark;
+  --theme-bg: #000000;
+  --theme-shell: #000000;
+  --theme-surface: #1c1c1e;
+  --theme-wallpaper-fade: #000000;
+  --theme-button-background: #2c2c2e;
+  --theme-text: #f5f5f7;
+  --theme-muted: #98989d;
+  --theme-line: #38383a;
+  --theme-accent: #0a84ff;
+  --theme-outgoing-background: #0756a5;
+  --theme-hover-background: #2c2c2e;
+  --theme-hover-text: #f5f5f7;
+  --theme-active-background: #17314b;
+  --theme-active-text: #f5f5f7;
+  --theme-selection-background: #142a40;
+  --theme-selection-text: #f5f5f7;
+  --theme-input-background: #2c2c2e;
+  --theme-input-text: #f5f5f7;
+  --theme-input-placeholder: #98989d;
+  --theme-input-border: #38383a;
+  --theme-input-focus: #0a84ff;
+}
