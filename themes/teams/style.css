@@ -1,0 +1,50 @@
+/* Adapted from fMess Teams palette; see ../LICENSE.fmess. */
+.viewdock-theme {
+  --theme-color-scheme: light;
+  --theme-bg: #f5f5f5;
+  --theme-shell: #e0e0e0;
+  --theme-surface: #ffffff;
+  --theme-wallpaper-fade: #f5f5f5;
+  --theme-button-background: #ebebeb;
+  --theme-text: #242424;
+  --theme-muted: #616161;
+  --theme-line: #d6d6d6;
+  --theme-accent: #5b5fc7;
+  --theme-outgoing-background: #c9caed;
+  --theme-hover-background: #f0f0f0;
+  --theme-hover-text: #242424;
+  --theme-active-background: #e3e3f4;
+  --theme-active-text: #242424;
+  --theme-selection-background: #e8e8f5;
+  --theme-selection-text: #242424;
+  --theme-input-background: #ffffff;
+  --theme-input-text: #242424;
+  --theme-input-placeholder: #616161;
+  --theme-input-border: #c7c7c7;
+  --theme-input-focus: #5b5fc7;
+}
+
+.viewdock-theme.__fb-dark-mode {
+  --theme-color-scheme: dark;
+  --theme-bg: #1f1f1f;
+  --theme-shell: #141414;
+  --theme-surface: #292929;
+  --theme-wallpaper-fade: #1f1f1f;
+  --theme-button-background: #242424;
+  --theme-text: #ffffff;
+  --theme-muted: #bdbdbd;
+  --theme-line: #424242;
+  --theme-accent: #a6a7dc;
+  --theme-outgoing-background: #4a4b70;
+  --theme-hover-background: #333333;
+  --theme-hover-text: #ffffff;
+  --theme-active-background: #3a3a50;
+  --theme-active-text: #ffffff;
+  --theme-selection-background: #343449;
+  --theme-selection-text: #ffffff;
+  --theme-input-background: #292929;
+  --theme-input-text: #ffffff;
+  --theme-input-placeholder: #bdbdbd;
+  --theme-input-border: #424242;
+  --theme-input-focus: #a6a7dc;
+}
