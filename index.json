@@ -147,7 +147,7 @@
       "description": "Hungarian interface language for Messenger Next.",
       "author": "rozsazoltan",
       "official": true,
-      "version": "1.0.5",
+      "version": "1.0.6",
       "category": "language",
       "lang": "locales/hu/lang.json"
     },
@@ -157,7 +157,7 @@
       "description": "German interface language for Messenger Next.",
       "author": "rozsazoltan",
       "official": true,
-      "version": "1.0.5",
+      "version": "1.0.6",
       "category": "language",
       "lang": "locales/de/lang.json"
     }
